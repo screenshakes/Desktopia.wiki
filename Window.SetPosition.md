@@ -1,4 +1,4 @@
-Sets the position of the window, in pixel;
+Sets the position of the window, in pixel.
 
 ```c#
 public void SetPosition(int x, int y)
