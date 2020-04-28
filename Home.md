@@ -21,38 +21,38 @@
 [SendText](https://github.com/screenshakes/Desktopia/wiki/Window.Send)    
 
 ## Inputs
-GetKey  
-GetKeyUp  
-GetKeyDown  
-GetAnyKey  
-GetAnyKeyDown  
-GetAnyKeyUp  
-PressedKeys  
-HoldKeys  
-ReleasedKeys  
-AddOnKeyDown  
-AddOnKeyUp  
-RemoveOnKeyDown  
-RemoveOnKeyUp  
-GetMouseButton  
-GetMouseButtonDown  
-GetMouseButtonUp  
-AddOnMouseMove  
-RemoveOnMouseMove  
-AddOnMouseDown  
-RemoveOnMouseDown  
-AddOnMouseUp  
-RemoveOnMouseUp 
+[GetKey](https://github.com/screenshakes/Desktopia/wiki/Inputs.GetKey)  
+[GetKeyUp](https://github.com/screenshakes/Desktopia/wiki/Inputs.GetKey)  
+[GetKeyDown](https://github.com/screenshakes/Desktopia/wiki/Inputs.GetKey)  
+[GetAnyKey](https://github.com/screenshakes/Desktopia/wiki/Inputs.GetKey)  
+[GetAnyKeyDown](https://github.com/screenshakes/Desktopia/wiki/Inputs.GetKey)  
+[GetAnyKeyUp](https://github.com/screenshakes/Desktopia/wiki/Inputs.GetKey)  
+[PressedKeys](https://github.com/screenshakes/Desktopia/wiki/Inputs.Keys)    
+[HoldKeys](https://github.com/screenshakes/Desktopia/wiki/Inputs.Keys)  
+[ReleasedKeys](https://github.com/screenshakes/Desktopia/wiki/Inputs.Keys)  
+[AddOnKeyDown](https://github.com/screenshakes/Desktopia/wiki/Inputs.KeysCallback)  
+[AddOnKeyUp](https://github.com/screenshakes/Desktopia/wiki/Inputs.KeysCallback)    
+[RemoveOnKeyDown](https://github.com/screenshakes/Desktopia/wiki/Inputs.KeysCallback)    
+[RemoveOnKeyUp](https://github.com/screenshakes/Desktopia/wiki/Inputs.KeysCallback)    
+[GetMouseButton](https://github.com/screenshakes/Desktopia/wiki/Inputs.GetMouse)    
+[GetMouseButtonDown](https://github.com/screenshakes/Desktopia/wiki/Inputs.GetMouse)  
+[GetMouseButtonUp](https://github.com/screenshakes/Desktopia/wiki/Inputs.GetMouse)  
+[AddOnMouseMove](https://github.com/screenshakes/Desktopia/wiki/Inputs.MouseCallback)  
+[RemoveOnMouseMove](https://github.com/screenshakes/Desktopia/wiki/Inputs.MouseCallback)  
+[AddOnMouseDown](https://github.com/screenshakes/Desktopia/wiki/Inputs.MouseCallback)  
+[RemoveOnMouseDown](https://github.com/screenshakes/Desktopia/wiki/Inputs.MouseCallback)  
+[AddOnMouseUp](https://github.com/screenshakes/Desktopia/wiki/Inputs.MouseCallback)  
+[RemoveOnMouseUp](https://github.com/screenshakes/Desktopia/wiki/Inputs.MouseCallback) 
 
 ## Cursor
-SetPosition  
-Move  
-Position  
+[SetPosition](https://github.com/screenshakes/Desktopia/wiki/Cursor.SetPosition)   
+[Move](https://github.com/screenshakes/Desktopia/wiki/Cursor.Move)  
+[Position](https://github.com/screenshakes/Desktopia/wiki/Cursor.Position)  
 
 ## Colliders
-List  
-RecalculateScreenToWorld  
+[List](https://github.com/screenshakes/Desktopia/wiki/Colliders.List)  
+[RecalculateScreenToWorld](https://github.com/screenshakes/Desktopia/wiki/Colliders.RecalculateScreenToWorld)  
 
 ## Files.DragDrop  
-AddCallback  
-RemoveCallback  
+[AddCallback](https://github.com/screenshakes/Desktopia/wiki/Files.DragDrop)  
+[RemoveCallback](https://github.com/screenshakes/Desktopia/wiki/Files.DragDrop)  
