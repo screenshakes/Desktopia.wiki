@@ -15,10 +15,10 @@
 [Minimize](https://github.com/screenshakes/Desktopia/wiki/Window.Minimize)    
 [Maximize](https://github.com/screenshakes/Desktopia/wiki/Window.Maximize)    
 [SetTitle](https://github.com/screenshakes/Desktopia/wiki/Window.SetTitle)    
-[SendKey](https://github.com/screenshakes/Desktopia/wiki/Window.SendKey)    
-[SendKeyDown](https://github.com/screenshakes/Desktopia/wiki/Window.SendKeyDown)    
-[SendKeyUp](https://github.com/screenshakes/Desktopia/wiki/Window.SendKeyUp)    
-[SendText](https://github.com/screenshakes/Desktopia/wiki/Window.SendText)    
+[SendKey](https://github.com/screenshakes/Desktopia/wiki/Window.Send)    
+[SendKeyDown](https://github.com/screenshakes/Desktopia/wiki/Window.Send)    
+[SendKeyUp](https://github.com/screenshakes/Desktopia/wiki/Window.Send)    
+[SendText](https://github.com/screenshakes/Desktopia/wiki/Window.Send)    
 
 ## Inputs
 GetKey  
