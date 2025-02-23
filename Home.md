@@ -49,6 +49,10 @@
 [Move](https://github.com/screenshakes/Desktopia/wiki/Cursor.Move)  
 [Position](https://github.com/screenshakes/Desktopia/wiki/Cursor.Position)  
 
+
+## Taskbar
+[GetInfos](https://github.com/screenshakes/Desktopia/wiki/Taskbar.GetInfos)   
+
 ## Colliders
 [List](https://github.com/screenshakes/Desktopia/wiki/Colliders.List)  
 [RecalculateScreenToWorld](https://github.com/screenshakes/Desktopia/wiki/Colliders.RecalculateScreenToWorld)  
